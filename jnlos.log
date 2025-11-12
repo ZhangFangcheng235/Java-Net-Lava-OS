@@ -1,0 +1,188 @@
+[2025-10-21 22:31:18] Application_Startup invoked
+[2025-10-21 22:31:18] Found configured hyc at D:\
+[2025-10-21 22:31:18] StartJNLOS invoked
+[2025-10-21 22:31:18] Unhandled exception in StartJNLOS: System.Windows.Markup.XamlParseException: “向类型为“System.Windows.Controls.UIElementCollection”的集合中添加值引发了异常。”，行号为“18”，行位置为“43”。
+ ---> System.ArgumentException: 无法将类型“LinearGradientBrush”的实例添加到类型“UIElementCollection”的集合。仅允许类型“UIElement”的项。
+   at System.Windows.Controls.UIElementCollection.Cast(Object value)
+   at System.Windows.Controls.UIElementCollection.System.Collections.IList.Add(Object value)
+   at System.Xaml.Schema.XamlTypeInvoker.AddToCollection(Object instance, Object item)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.Add(Object collection, XamlType collectionType, Object value, XamlType valueXamlType)
+   --- End of inner exception stack trace ---
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at JNLOS.SplashScreenWindow.InitializeComponent() in F:\JNLOS\SplashScreenWindow.xaml:line 1
+   at JNLOS.SplashScreenWindow..ctor(Action onComplete) in F:\JNLOS\SplashScreenWindow.xaml.cs:line 32
+   at JNLOS.App.StartJNLOS() in F:\JNLOS\App.xaml.cs:line 97
+[2025-10-21 22:32:26] Application_Startup invoked
+[2025-10-21 22:32:26] Found configured hyc at D:\
+[2025-10-21 22:32:26] StartJNLOS invoked
+[2025-10-21 22:32:26] Showing SplashScreenWindow
+[2025-10-21 22:32:37] SplashScreen complete callback
+[2025-10-21 22:33:22] Application_Startup invoked
+[2025-10-21 22:33:23] Found configured hyc at D:\
+[2025-10-21 22:33:23] StartJNLOS invoked
+[2025-10-21 22:33:23] Showing SplashScreenWindow
+[2025-10-21 22:33:34] SplashScreen complete callback
+[2025-10-22 20:03:25] Application_Startup invoked
+[2025-10-22 20:03:25] Found configured hyc at D:\
+[2025-10-22 20:03:25] StartJNLOS invoked
+[2025-10-22 20:03:25] Showing SplashScreenWindow
+[2025-10-22 20:03:36] SplashScreen complete callback
+[2025-10-22 20:11:45] Application_Startup invoked
+[2025-10-22 20:11:45] Launching InstallationWindow
+[2025-10-22 20:12:08] InstallationWindow returned: True
+[2025-10-22 20:12:08] StartJNLOS invoked
+[2025-10-22 20:12:08] Showing SplashScreenWindow
+[2025-10-22 20:26:50] Application_Startup invoked
+[2025-10-22 20:26:50] Found configured hyc at D:\
+[2025-10-22 20:26:50] StartJNLOS invoked
+[2025-10-22 20:26:50] Showing SplashScreenWindow
+[2025-10-22 20:27:02] SplashScreen complete callback
+[2025-10-22 20:42:13] Application_Startup invoked
+[2025-10-22 20:42:13] Found configured hyc at D:\
+[2025-10-22 20:42:13] StartJNLOS invoked
+[2025-10-22 20:42:13] Creating SplashScreenWindow with callback
+[2025-10-22 20:42:13] Showing SplashScreenWindow
+[2025-10-22 20:42:24] SplashScreen complete callback
+[2025-10-22 20:42:24] SplashScreen complete callback
+[2025-10-22 20:48:14] Application_Startup invoked
+[2025-10-22 20:48:14] Found configured hyc at D:\
+[2025-10-22 20:48:14] StartJNLOS invoked
+[2025-10-22 20:48:14] Creating SplashScreenWindow with callback
+[2025-10-22 20:48:14] Showing SplashScreenWindow
+[2025-10-22 20:48:25] SplashScreen: CompleteSplash invoking OnAnimationComplete
+[2025-10-22 20:48:25] SplashScreen complete callback
+[2025-10-22 20:54:21] Application_Startup invoked
+[2025-10-22 20:54:21] Found configured hyc at D:\
+[2025-10-22 20:54:21] StartJNLOS invoked
+[2025-10-22 20:54:21] Creating SplashScreenWindow
+[2025-10-22 20:54:22] Showing SplashScreenWindow
+[2025-10-22 20:54:33] SplashScreen: CompleteSplash invoking OnAnimationComplete
+[2025-10-22 20:54:33] SplashScreen complete callback
+[2025-10-22 20:54:33] hasUserAccount = False
+[2025-10-22 20:54:33] No user account found - launching UserSetupWindow (Dispatcher)
+[2025-10-22 20:54:33] Showing UserSetupWindow (Dialog)
+[2025-10-22 20:54:33] UserSetupWindow dialog returned: 
+[2025-10-22 20:54:33] User setup canceled or failed; shutting down.
+[2025-10-22 21:07:07] Application_Startup invoked
+[2025-10-22 21:07:07] Found configured hyc at D:\
+[2025-10-22 21:07:07] StartJNLOS invoked
+[2025-10-22 21:07:07] Creating SplashScreenWindow
+[2025-10-22 21:07:07] Showing SplashScreenWindow
+[2025-10-22 21:07:18] SplashScreen: CompleteSplash invoking OnAnimationComplete
+[2025-10-22 21:07:18] SplashScreen complete callback
+[2025-10-22 21:07:18] hasUserAccount = True
+[2025-10-22 21:07:18] Creating WelcomeWindow
+[2025-10-22 21:07:18] Attempting to show WelcomeWindow (Dispatcher)
+[2025-10-22 21:07:18] WelcomeWindow shown and activated (Dispatcher)
+[2025-10-22 21:15:20] Application_Startup invoked
+[2025-10-22 21:15:20] Found configured hyc at D:\
+[2025-10-22 21:15:20] StartJNLOS invoked
+[2025-10-22 21:15:20] Creating SplashScreenWindow
+[2025-10-22 21:15:20] Showing SplashScreenWindow
+[2025-10-22 21:15:32] SplashScreen: CompleteSplash invoking OnAnimationComplete
+[2025-10-22 21:15:32] SplashScreen complete callback
+[2025-10-22 21:15:32] hasUserAccount = True
+[2025-10-22 21:15:32] Creating WelcomeWindow
+[2025-10-22 21:15:32] Attempting to show WelcomeWindow (Dispatcher)
+[2025-10-22 21:15:32] WelcomeWindow shown and activated (Dispatcher)
+[2025-10-22 21:28:51] Application_Startup invoked
+[2025-10-22 21:28:51] Found configured hyc at D:\
+[2025-10-22 21:28:51] StartJNLOS invoked
+[2025-10-22 21:28:51] Creating SplashScreenWindow
+[2025-10-22 21:28:51] Showing SplashScreenWindow
+[2025-10-22 21:29:02] SplashScreen: CompleteSplash invoking OnAnimationComplete
+[2025-10-22 21:29:02] SplashScreen complete callback
+[2025-10-22 21:29:02] hasUserAccount = True
+[2025-10-22 21:29:02] Creating WelcomeWindow
+[2025-10-22 21:29:03] Attempting to show WelcomeWindow (Dispatcher)
+[2025-10-22 21:29:03] WelcomeWindow shown and activated (Dispatcher)
+[2025-10-22 21:29:10] Application_Startup invoked
+[2025-10-22 21:29:10] Found configured hyc at D:\
+[2025-10-22 21:29:10] StartJNLOS invoked
+[2025-10-22 21:29:10] Creating SplashScreenWindow
+[2025-10-22 21:29:10] Showing SplashScreenWindow
+[2025-10-22 21:29:22] SplashScreen: CompleteSplash invoking OnAnimationComplete
+[2025-10-22 21:29:22] SplashScreen complete callback
+[2025-10-22 21:29:22] hasUserAccount = True
+[2025-10-22 21:29:22] Creating WelcomeWindow
+[2025-10-22 21:29:22] Attempting to show WelcomeWindow (Dispatcher)
+[2025-10-22 21:29:22] WelcomeWindow shown and activated (Dispatcher)
+[2025-10-22 21:45:10] Application_Startup invoked
+[2025-10-22 21:45:10] Found configured hyc at D:\
+[2025-10-22 21:45:10] StartJNLOS invoked
+[2025-10-22 21:45:10] Creating SplashScreenWindow
+[2025-10-22 21:45:11] Showing SplashScreenWindow
+[2025-10-22 21:45:22] ProceedToWelcome invoked
+[2025-10-22 21:45:22] hasUserAccount = True
+[2025-10-22 21:45:22] Creating WelcomeWindow
+[2025-10-22 21:45:22] Attempting to show WelcomeWindow (Dispatcher)
+[2025-10-22 21:45:22] WelcomeWindow shown and activated (Dispatcher)
+[2025-10-22 21:45:22] SplashScreen: CompleteSplash invoking OnAnimationComplete
+[2025-10-22 21:53:39] Application_Startup invoked
+[2025-10-22 21:53:39] Found configured hyc at D:\
+[2025-10-22 21:53:39] StartJNLOS invoked
+[2025-10-22 21:53:39] Creating SplashScreenWindow
+[2025-10-22 21:53:39] Showing SplashScreenWindow
+[2025-10-22 21:53:50] ProceedToWelcome invoked
+[2025-10-22 21:53:50] hasUserAccount = True
+[2025-10-22 21:53:50] Creating WelcomeWindow
+[2025-10-22 21:53:50] Attempting to show WelcomeWindow (Dispatcher)
+[2025-10-22 21:53:50] WelcomeWindow shown and activated (Dispatcher)
+[2025-10-22 21:53:51] SplashScreen: CompleteSplash invoking OnAnimationComplete
+[2025-10-22 21:58:22] Application_Startup invoked
+[2025-10-22 21:58:22] Found configured hyc at D:\
+[2025-10-22 21:58:22] StartJNLOS invoked
+[2025-10-22 21:58:22] Creating SplashScreenWindow
+[2025-10-22 21:58:22] Showing SplashScreenWindow
+[2025-10-22 21:58:33] ProceedToWelcome invoked
+[2025-10-22 21:58:33] hasUserAccount = True
+[2025-10-22 21:58:33] Creating WelcomeWindow
+[2025-10-22 21:58:33] Attempting to show WelcomeWindow (Dispatcher)
+[2025-10-22 21:58:33] WelcomeWindow shown and activated (Dispatcher)
+[2025-10-22 21:58:33] SplashScreen: CompleteSplash invoking OnAnimationComplete
+[2025-10-22 22:04:00] Application_Startup invoked
+[2025-10-22 22:04:00] Found configured hyc at D:\
+[2025-10-22 22:04:00] StartJNLOS invoked
+[2025-10-22 22:04:00] Creating SplashScreenWindow
+[2025-10-22 22:04:00] Showing SplashScreenWindow
+[2025-10-22 22:04:11] ProceedToWelcome invoked
+[2025-10-22 22:04:11] hasUserAccount = True
+[2025-10-22 22:04:11] Creating WelcomeWindow
+[2025-10-22 22:04:11] Attempting to show WelcomeWindow (Dispatcher)
+[2025-10-22 22:04:11] WelcomeWindow shown and activated (Dispatcher)
+[2025-10-22 22:04:12] SplashScreen: CompleteSplash invoking OnAnimationComplete
+[2025-10-22 22:07:41] Application_Startup invoked
+[2025-10-22 22:07:41] Found configured hyc at D:\
+[2025-10-22 22:07:41] StartJNLOS invoked
+[2025-10-22 22:07:42] Creating SplashScreenWindow
+[2025-10-22 22:07:42] Showing SplashScreenWindow
+[2025-10-22 22:07:53] ProceedToWelcome invoked
+[2025-10-22 22:07:53] hasUserAccount = True
+[2025-10-22 22:07:53] Creating WelcomeWindow
+[2025-10-22 22:07:53] Attempting to show WelcomeWindow (Dispatcher)
+[2025-10-22 22:07:53] WelcomeWindow shown and activated (Dispatcher)
+[2025-10-22 22:07:53] SplashScreen: CompleteSplash invoking OnAnimationComplete
+[2025-10-24 19:47:14] Application_Startup invoked
+[2025-10-24 19:47:14] Found configured hyc at D:\
+[2025-10-24 19:47:14] StartJNLOS invoked
+[2025-10-24 19:47:14] Creating SplashScreenWindow
+[2025-10-24 19:47:15] Showing SplashScreenWindow
+[2025-10-24 19:47:26] ProceedToWelcome invoked
+[2025-10-24 19:47:26] hasUserAccount = True
+[2025-10-24 19:47:26] Creating WelcomeWindow
+[2025-10-24 19:47:26] Attempting to show WelcomeWindow (Dispatcher)
+[2025-10-24 19:47:26] WelcomeWindow shown and activated (Dispatcher)
+[2025-10-24 19:47:52] Application_Startup invoked
+[2025-10-24 19:47:52] Found configured hyc at D:\
+[2025-10-24 19:47:52] StartJNLOS invoked
+[2025-10-24 19:47:52] Creating SplashScreenWindow
+[2025-10-24 19:47:52] Showing SplashScreenWindow
+[2025-10-24 19:48:04] ProceedToWelcome invoked
+[2025-10-24 19:48:04] hasUserAccount = True
+[2025-10-24 19:48:04] Creating WelcomeWindow
+[2025-10-24 19:48:04] Attempting to show WelcomeWindow (Dispatcher)
+[2025-10-24 19:48:04] WelcomeWindow shown and activated (Dispatcher)
